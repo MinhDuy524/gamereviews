@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="er-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c1608"/>
+      <stop offset="50%" stop-color="#0a0805"/>
+      <stop offset="100%" stop-color="#2d220b"/>
+    </linearGradient>
+    <radialGradient id="gold-glow" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#er-bg)"/>
+  <circle cx="300" cy="140" r="160" fill="url(#gold-glow)"/>
+  <circle cx="300" cy="130" r="70" fill="none" stroke="#f59e0b" stroke-width="4" opacity="0.8"/>
+  <circle cx="260" cy="150" r="60" fill="none" stroke="#d97706" stroke-width="3" opacity="0.7"/>
+  <circle cx="340" cy="150" r="60" fill="none" stroke="#d97706" stroke-width="3" opacity="0.7"/>
+  <line x1="300" y1="40" x2="300" y2="230" stroke="#fef08a" stroke-width="3" opacity="0.9"/>
+  <text x="300" y="275" font-family="'Segoe UI', -apple-system, sans-serif" font-size="24" font-weight="900" text-anchor="middle" fill="#fef08a" letter-spacing="4">ELDEN RING</text>
+  <text x="300" y="305" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#f59e0b" letter-spacing="3">SHADOW OF THE ERDTREE</text>
+  <rect x="230" y="322" width="140" height="22" rx="11" fill="#f59e0b" fill-opacity="0.2" stroke="#f59e0b" stroke-width="1"/>
+  <text x="300" y="337" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#fbbf24">GOTY EDITION ★ 10/10</text>
+</svg>

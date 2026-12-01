@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="def-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="50%" stop-color="#0f111a"/>
+      <stop offset="100%" stop-color="#311042"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#def-bg)"/>
+  <circle cx="300" cy="150" r="90" fill="#2e364f" opacity="0.5"/>
+  <text x="300" y="165" font-family="'Segoe UI', -apple-system, sans-serif" font-size="64" text-anchor="middle" fill="#f59e0b">🎮</text>
+  <text x="300" y="250" font-family="'Segoe UI', -apple-system, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#f8fafc" letter-spacing="2">GAME REVIEWS HUB</text>
+  <text x="300" y="285" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13" text-anchor="middle" fill="#94a3b8">Featured Video Game Critique</text>
+</svg>
